@@ -1,0 +1,9 @@
+# Offline replay, CPython 3.12
+duckdb==1.5.6
+polars==2.2.0
+pyarrow==26.0.1
+numpy==2.5.5
+scipy==1.18.1
+# vnpy.alpha imports OLS when the backtesting engine is imported.
+statsmodels==0.15.0
+vnpy==4.5.0

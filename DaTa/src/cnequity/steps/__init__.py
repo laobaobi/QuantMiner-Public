@@ -1,0 +1,36 @@
+# QuantMiner public edition: modified from CNEquity 0.29.0. See DaTa/NOTICE.
+# Importing this package registers all built-in steps.
+from cnequity.orchestrator.registry import register_calendar
+from cnequity.query.calendar import ExchangeCalendar
+from cnequity.steps import (  # noqa: F401
+    bars,
+    capital,
+    commodity,
+    derivatives,
+    economic_calendar,
+    economic_events,
+    etf_profiles,
+    events,
+    finalize,
+    fsi_peer,
+    fund_flow_ths,
+    fund_metrics,
+    fund_nav,
+    fundamentals,
+    hot_rank,
+    intraday,
+    macro_risk,
+    market_holidays,
+    minute_resamples,
+    news_headlines,
+    reference,
+    research,
+    sector_bars,
+    sector_fund_flow,
+    sector_fund_flow_ths,
+    structure,
+    ticks,
+    tushare_extras,
+)
+
+register_calendar(ExchangeCalendar)
